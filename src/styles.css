@@ -499,8 +499,8 @@ footer {
   @apply fixed grid place-items-center rounded-full;
   bottom: 22px;
   right: 25px;
-  width: 51px;
-  height: 51px;
+  width: 68px;
+  height: 68px;
   background: var(--color-pine);
   color: #fff;
   border: 1px solid #a2b29a;
@@ -671,7 +671,7 @@ footer {
   .footer-bottom {
     flex-direction: column;
     gap: 0;
-    padding-bottom: 40px;
+    padding-bottom: 64px;
   }
   .footer-bottom p {
     margin: 5px 0;
@@ -679,8 +679,8 @@ footer {
   .floating-contact {
     right: 16px;
     bottom: 16px;
-    width: 47px;
-    height: 47px;
+    width: 62px;
+    height: 62px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

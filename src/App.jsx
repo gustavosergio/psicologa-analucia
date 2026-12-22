@@ -451,8 +451,8 @@ export default function App() {
       <WhatsAppLink className="floating-contact" aria-label="Conversar com Analúcia pelo WhatsApp">
         <svg
           viewBox="0 0 24 24"
-          width="24"
-          height="24"
+          width="32"
+          height="32"
           fill="none"
           stroke="currentColor"
           strokeWidth="1.6"
