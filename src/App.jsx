@@ -390,9 +390,27 @@ function Contact() {
 }
 
 export default function App() {
+  const mainRef = useRef(null);
+
   useEffect(() => {
     const sectionId = window.location.hash.slice(1);
     if (sectionId) document.getElementById(sectionId)?.scrollIntoView();
+  }, []);
+
+  useEffect(() => {
+    if (!('IntersectionObserver' in window)) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('heading-revealed');
+          observer.unobserve(entry.target);
+        }
+      }
+    });
+
+    mainRef.current.querySelectorAll('h2').forEach((heading) => observer.observe(heading));
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -401,7 +419,7 @@ export default function App() {
         Pular para o conteúdo
       </a>
       <Header />
-      <main id="conteudo" tabIndex={-1}>
+      <main id="conteudo" ref={mainRef} tabIndex={-1}>
         <Hero />
         <div className="values-strip flex items-center justify-center gap-[6vw] p-6 max-[720px]:flex-wrap max-[720px]:gap-[13px] max-[720px]:px-[18px] max-[720px]:py-5">
           <span>Escuta sem julgamentos</span>
