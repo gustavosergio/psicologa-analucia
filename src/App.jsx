@@ -90,9 +90,7 @@ function Hero() {
       id="inicio"
     >
       <div className="hero-copy">
-        <p className="eyebrow">
-          <span className="dot"></span> PSICOTERAPIA ON-LINE PARA ADULTOS
-        </p>
+        <p className="hero-service">Psicoterapia on-line para adultos</p>
         <h1>
           Um espaço para se escutar.
           <em>Um tempo para você.</em>

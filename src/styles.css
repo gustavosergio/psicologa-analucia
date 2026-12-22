@@ -143,11 +143,18 @@ summary:focus-visible {
   gap: 10px;
   margin: 0 0 23px;
 }
-.dot {
-  height: 6px;
-  width: 6px;
-  border-radius: 50%;
-  background: #8c9b70;
+.hero-service {
+  display: inline-block;
+  margin: 0 0 24px;
+  padding: 8px 14px;
+  border: 1px solid #b7c3ac;
+  border-radius: 999px;
+  background: #e6e9dc;
+  color: var(--color-deep);
+  font-size: clamp(0.75rem, 1.3vw, 0.9375rem);
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
 }
 .hero h1 {
   font-family: var(--font-serif);
