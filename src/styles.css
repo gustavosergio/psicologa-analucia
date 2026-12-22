@@ -19,7 +19,7 @@
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 105px;
+  scroll-padding-top: clamp(24px, 4vw, 56px);
 }
 body {
   margin: 0;
@@ -537,9 +537,6 @@ footer {
   }
 }
 @media (max-width: 720px) {
-  html {
-    scroll-padding-top: 25px;
-  }
   .header {
     height: 85px;
     padding: 0 24px;

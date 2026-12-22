@@ -390,13 +390,18 @@ function Contact() {
 }
 
 export default function App() {
+  useEffect(() => {
+    const sectionId = window.location.hash.slice(1);
+    if (sectionId) document.getElementById(sectionId)?.scrollIntoView();
+  }, []);
+
   return (
     <>
       <a className="skip" href="#conteudo">
         Pular para o conteúdo
       </a>
       <Header />
-      <main id="conteudo">
+      <main id="conteudo" tabIndex={-1}>
         <Hero />
         <div className="values-strip flex items-center justify-center gap-[6vw] p-6 max-[720px]:flex-wrap max-[720px]:gap-[13px] max-[720px]:px-[18px] max-[720px]:py-5">
           <span>Escuta sem julgamentos</span>
