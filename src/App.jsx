@@ -77,9 +77,7 @@ function Header() {
           Dúvidas
         </a>
       </nav>
-      <WhatsAppLink className="button small header-cta">
-        Vamos conversar <span>↗</span>
-      </WhatsAppLink>
+      <WhatsAppLink className="button small header-cta">Vamos conversar</WhatsAppLink>
     </header>
   );
 }
@@ -100,9 +98,7 @@ function Hero() {
           Gestalt-terapia pelo Instituto Mutuar. Atendo adultos on-line, de Recife para onde você
           estiver.
         </p>
-        <WhatsAppLink className="button">
-          Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
-        </WhatsAppLink>
+        <WhatsAppLink className="button">Agendar pelo WhatsApp</WhatsAppLink>
         <p className="hero-note">
           <span className="note-icon" aria-hidden="true">
             ◷
@@ -226,9 +222,7 @@ function About() {
           considera sua história e respeita o seu tempo.
         </p>
         <div className="signature">Analúcia Guedes</div>
-        <WhatsAppLink className="text-link">
-          Será um prazer conhecer sua história <span>↗</span>
-        </WhatsAppLink>
+        <WhatsAppLink className="text-link">Será um prazer conhecer sua história</WhatsAppLink>
       </div>
     </section>
   );
@@ -307,9 +301,7 @@ function Faq() {
           Começar algo novo pode trazer dúvidas.
           <br /> Podemos conversar sobre elas.
         </p>
-        <WhatsAppLink className="text-link">
-          Tenho outra dúvida <span>↗</span>
-        </WhatsAppLink>
+        <WhatsAppLink className="text-link">Tenho outra dúvida</WhatsAppLink>
       </div>
       <div className="faq-list">
         <details open>
@@ -389,9 +381,7 @@ function Contact() {
         Se chegou o momento de olhar para si com mais cuidado,
         <br /> estou aqui para caminhar ao seu lado.
       </p>
-      <WhatsAppLink className="button light">
-        Conversar com Analúcia <span>↗</span>
-      </WhatsAppLink>
+      <WhatsAppLink className="button light">Conversar com Analúcia</WhatsAppLink>
       <span className="contact-note">
         Atendimento on-line para adultos · Segunda a quinta, das 19h às 22h
       </span>
@@ -438,7 +428,7 @@ export default function App() {
             <a href="tel:+5581988429803">(81) 98842-9803</a>
           </div>
           <a href="#inicio" className="back-top">
-            Voltar ao início ↑
+            Voltar ao início
           </a>
         </div>
         <div className="footer-bottom flex justify-between">

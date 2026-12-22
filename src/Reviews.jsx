@@ -47,7 +47,7 @@ function ReviewCard({ entry, position }) {
         target="_blank"
         rel="noopener noreferrer"
       >
-        Trecho da avaliação · Ler no Google ↗
+        Trecho da avaliação · Ler no Google
       </a>
     </article>
   );
@@ -144,7 +144,7 @@ function ReviewCarousel() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Ver avaliações no Google <span aria-hidden="true">↗</span>
+          Ver avaliações no Google
         </a>
       </div>
       <div
@@ -169,12 +169,12 @@ function ReviewCarousel() {
           />
         </div>
         <div className="review-controls flex items-center justify-between">
-          <div className="review-arrows flex gap-2">
+          <div className="review-navigation flex gap-2">
             <button type="button" aria-label="Avaliação anterior" onClick={() => show(current - 1)}>
-              ←
+              Anterior
             </button>
             <button type="button" aria-label="Próxima avaliação" onClick={() => show(current + 1)}>
-              →
+              Próxima
             </button>
           </div>
           <div
