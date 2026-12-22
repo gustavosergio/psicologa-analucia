@@ -18,7 +18,7 @@ function Brand() {
   return (
     <a
       className="brand flex items-center gap-[14px] whitespace-nowrap"
-      href="#inicio"
+      href="./"
       aria-label="Analúcia Guedes, início"
     >
       <span className="brand-symbol original-symbol" aria-hidden="true">
