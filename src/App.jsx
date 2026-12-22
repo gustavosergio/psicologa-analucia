@@ -86,7 +86,7 @@ function Header() {
 function Hero() {
   return (
     <section
-      className="hero section relative grid grid-cols-[1.12fr_1fr] items-center gap-[5vw] overflow-hidden pt-[74px] pb-[84px] max-[1050px]:gap-[35px] max-[720px]:grid-cols-1 max-[720px]:gap-9 max-[720px]:pt-11 max-[720px]:pb-[65px]"
+      className="hero section relative grid grid-cols-[1.12fr_1fr] items-center gap-[7vw] overflow-hidden pt-[64px] pb-[66px] max-[1050px]:gap-[35px] max-[720px]:grid-cols-1 max-[720px]:gap-9 max-[720px]:pt-11 max-[720px]:pb-[42px]"
       id="inicio"
     >
       <div className="hero-copy">
@@ -94,35 +94,23 @@ function Hero() {
           <span className="dot"></span> PSICOTERAPIA ON-LINE PARA ADULTOS
         </p>
         <h1>
-          Um espaço para
-          <br /> se escutar.
-          <br /> <em>Um tempo para você.</em>
+          Um espaço para se escutar.
+          <em>Um tempo para você.</em>
         </h1>
-        <div className="approach-highlight">
-          <span aria-hidden="true">&#10035;&#65038;</span>
-          <div>
-            <strong>Gestalt-terapia</strong>
-            <span>Abordagem Humanista · Formação pelo Instituto Mutuar</span>
-          </div>
-        </div>
         <p className="intro">
-          Meu nome é <strong>Analúcia</strong>, sou <strong>Psicóloga Clínica</strong> de abordagem
-          Humanista, com formação em <strong>Gestalt-terapia pelo Instituto Mutuar</strong>. Moro em
-          Recife-PE e atendo <strong>adultos na modalidade on-line</strong>, no período da noite{' '}
-          <strong>(das 19h às 22h)</strong>.
+          Sou Analúcia Guedes, psicóloga clínica de abordagem Humanista com formação em
+          Gestalt-terapia pelo Instituto Mutuar. Atendo adultos on-line, de Recife para onde você
+          estiver.
         </p>
         <WhatsAppLink className="button">
-          Vamos dar o primeiro passo? <span>↗</span>
+          Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
         </WhatsAppLink>
-        <div className="hero-note">
+        <p className="hero-note">
           <span className="note-icon" aria-hidden="true">
             ◷
           </span>
-          <span>
-            No seu espaço, no seu tempo.
-            <br /> <b>Atendimento on-line · Horários à noite</b>
-          </span>
-        </div>
+          Segunda a quinta, das 19h às 22h
+        </p>
       </div>
       <div className="hero-visual relative w-full">
         <div className="portrait-wrap relative z-[1] overflow-hidden">
@@ -134,30 +122,11 @@ function Hero() {
             fetchPriority="high"
           />
         </div>
-        <svg className="orbit" viewBox="0 0 600 660" fill="none" aria-hidden="true">
-          <ellipse
-            cx="305"
-            cy="330"
-            rx="270"
-            ry="310"
-            transform="rotate(18 305 330)"
-            stroke="currentColor"
-          />
-        </svg>
-        <div className="portrait-label">
-          <span className="label-mark">&#10035;&#65038;</span>
-          <div>
-            Presença que acolhe.
-            <br /> <em>Escuta que aproxima.</em>
-          </div>
-        </div>
         <p className="portrait-caption">
-          ANALÚCIA GUEDES CORDEIRO <span>Psicóloga clínica</span>
+          <strong>Analúcia Guedes Cordeiro</strong>
+          <span>Psicóloga clínica · CRP 02/24092</span>
         </p>
       </div>
-      <a className="scroll-hint" href="#terapia">
-        CONHEÇA ESSE CAMINHO <span>↓</span>
-      </a>
     </section>
   );
 }
