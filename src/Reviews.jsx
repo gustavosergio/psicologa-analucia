@@ -61,6 +61,7 @@ export default function Reviews() {
 function ReviewCarousel() {
   const section = useRef(null);
   const [current, setCurrent] = useState(0);
+  const [touchStart, setTouchStart] = useState(null);
   const [announcement, setAnnouncement] = useState('');
   const [paused, setPaused] = useState(
     () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
@@ -107,16 +108,32 @@ function ReviewCarousel() {
   }, []);
 
   useEffect(() => {
-    if (count < 2 || paused || hovering || focused || !inView || !pageVisible) return;
+    if (count < 2 || paused || hovering || focused || touchStart || !inView || !pageVisible) return;
     const delay = Math.max(8000, (entries[current].text?.length || 0) * 65);
     const timer = window.setTimeout(() => setCurrent((current + 1) % count), delay);
     return () => window.clearTimeout(timer);
-  }, [count, current, focused, hovering, inView, pageVisible, paused]);
+  }, [count, current, focused, hovering, inView, pageVisible, paused, touchStart]);
 
   function show(index) {
     const next = (index + count) % count;
     setCurrent(next);
     setAnnouncement(next + 1 + ' de ' + count + ' avaliações');
+  }
+
+  function startSwipe(event) {
+    if (event.pointerType !== 'touch' || !event.isPrimary || event.target.closest('a')) return;
+    setTouchStart({ id: event.pointerId, x: event.clientX, y: event.clientY });
+  }
+
+  function finishSwipe(event) {
+    if (touchStart?.id !== event.pointerId) return;
+    setTouchStart(null);
+
+    const horizontal = event.clientX - touchStart.x;
+    const vertical = event.clientY - touchStart.y;
+    if (Math.abs(horizontal) < 45 || Math.abs(horizontal) <= Math.abs(vertical)) return;
+
+    show(current + (horizontal < 0 ? 1 : -1));
   }
 
   function handleKeyDown(event) {
@@ -161,7 +178,15 @@ function ReviewCarousel() {
           if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false);
         }}
       >
-        <div aria-live="off">
+        <div
+          className="touch-pan-y touch-pinch-zoom"
+          aria-live="off"
+          onPointerDown={startSwipe}
+          onPointerUp={finishSwipe}
+          onPointerCancel={(event) => {
+            if (touchStart?.id === event.pointerId) setTouchStart(null);
+          }}
+        >
           <ReviewCard
             key={current}
             entry={entries[current]}
